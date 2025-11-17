@@ -47,3 +47,7 @@ examples/claude_config.json
 
 # Database files
 *.db
+
+# Repomix output files (anywhere in the project)
+repomix-output.xml
+**/repomix-output.xml
